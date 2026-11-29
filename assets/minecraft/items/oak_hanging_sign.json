@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "minted_coins:shop_sign",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minted_coins:item/shop_sign"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/oak_hanging_sign"
+    }
+  }
+}
