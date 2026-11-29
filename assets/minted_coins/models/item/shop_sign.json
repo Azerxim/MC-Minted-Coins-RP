@@ -2,7 +2,7 @@
 	"format_version": "26.3",
 	"credit": "Made with Blockbench",
 	"textures": {
-		"0": "minted_coins:item/shop_sign",
+		"0": "minted_coins:block/shop_sign",
 		"1": "block/dark_oak_planks",
 		"2": "block/stripped_dark_oak_log",
 		"3": "block/iron_chain",
