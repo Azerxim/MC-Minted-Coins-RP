@@ -167,7 +167,7 @@
   "dialog.minted_coins.shop.hide_name": "Masquer le nom",
   "dialog.minted_coins.shop.hide_name.tooltip": "Le nom de la boutique ne flotte plus au-dessus du marchand. Il reste visible quand un joueur regarde le marchand en face, et dans sa fenêtre d'échange.",
   "dialog.minted_coins.shop.show_name": "Afficher le nom",
-  "dialog.minted_coins.shop.show_name.tooltip": "Le nom de la boutique flotte de nouveau au-dessus du marchand.",
+  "dialog.minted_coins.shop.show_name.tooltip": "Le nom de la boutique flotte au-dessus du marchand, visible de loin.",
   "dialog.minted_coins.shop.sell": "Vendre : main principale contre main secondaire",
   "dialog.minted_coins.shop.sell.tooltip": "Les clients paient les pièces de votre main secondaire et reçoivent la marchandise de votre main principale, prise dans le stock.",
   "item.minted_coins.shop_key": "Clé de boutique",

@@ -167,7 +167,7 @@
   "dialog.minted_coins.shop.hide_name": "Namen ausblenden",
   "dialog.minted_coins.shop.hide_name.tooltip": "Der Name des Ladens schwebt nicht mehr über dem Händler. Er erscheint weiterhin, wenn ein Spieler den Händler direkt ansieht, und im Handelsfenster.",
   "dialog.minted_coins.shop.show_name": "Namen einblenden",
-  "dialog.minted_coins.shop.show_name.tooltip": "Der Name des Ladens schwebt wieder über dem Händler.",
+  "dialog.minted_coins.shop.show_name.tooltip": "Der Name des Ladens schwebt über dem Händler, schon von Weitem sichtbar.",
   "dialog.minted_coins.shop.sell": "Verkaufen: Haupthand gegen Nebenhand",
   "dialog.minted_coins.shop.sell.tooltip": "Kunden zahlen die Münzen aus deiner Nebenhand und erhalten die Ware aus deiner Haupthand, aus dem Vorrat genommen.",
   "item.minted_coins.shop_key": "Ladenschlüssel",

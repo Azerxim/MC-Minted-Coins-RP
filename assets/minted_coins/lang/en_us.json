@@ -167,7 +167,7 @@
   "dialog.minted_coins.shop.hide_name": "Hide the name",
   "dialog.minted_coins.shop.hide_name.tooltip": "The name of the shop no longer floats above the merchant. It still shows when a player looks straight at the merchant, and in its trading screen.",
   "dialog.minted_coins.shop.show_name": "Show the name",
-  "dialog.minted_coins.shop.show_name.tooltip": "The name of the shop floats above the merchant again.",
+  "dialog.minted_coins.shop.show_name.tooltip": "The name of the shop floats above the merchant, for everyone to see from afar.",
   "dialog.minted_coins.shop.sell": "Sell: main hand for off hand",
   "dialog.minted_coins.shop.sell.tooltip": "Customers pay the coins in your off hand and get the goods in your main hand, taken from the stock.",
   "item.minted_coins.shop_key": "Shop Key",
